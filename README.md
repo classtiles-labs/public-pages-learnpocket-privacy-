@@ -12,13 +12,18 @@ die Datenschutzerklaerung veroeffentlicht wird und das App-Repo privat bleiben k
 5. `Deploy from a branch` waehlen
 6. Branch `main` und Ordner `/ (root)` waehlen
 
-## Erwartete URL
+## Aktuell veroeffentlichte URL
 
-Wenn das Repo `learnpocket-privacy` unter dem Account `classtiles-labs` liegt, ist die URL:
+Das Repo heisst derzeit `public-pages-learnpocket-privacy-`, die Seite ist live unter:
 
-`https://classtiles-labs.github.io/learnpocket-privacy/`
+`https://classtiles-labs.github.io/public-pages-learnpocket-privacy-/`
 
-## Vor dem Release anpassen
+Genau diese URL muss in App Store Connect im Feld `Datenschutzrichtlinie-URL` stehen.
+Wird das Repo spaeter auf `learnpocket-privacy` umbenannt, aendert sich die URL auf
+`https://classtiles-labs.github.io/learnpocket-privacy/` und muss in App Store Connect
+nachgezogen werden.
 
-- Verantwortliche Stelle
-- Kontaktadresse fuer Datenschutzanfragen
+## Inhalt
+
+`index.html` ist eine Kopie von `privacy.html` aus dem App-Repo. Beide Dateien muessen
+identisch bleiben; nach jeder Aenderung an `privacy.html` erneut kopieren.

@@ -3,202 +3,546 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Datenschutzerklaerung - Pufferfish LearnPocket</title>
-  <meta name="description" content="Datenschutzerklaerung fuer die iOS-App Pufferfish LearnPocket.">
+  <title>Datenschutzerklärung – Pufferfish LearnPocket</title>
+  <meta name="description" content="Datenschutzerklärung der iOS-App Pufferfish LearnPocket. Alle Lerninhalte bleiben lokal auf dem Gerät; kein Tracking, keine Nutzerkonten.">
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAAE9klEQVRIDe1VW2wUVRg+t5k5s7uzF/bCgmBp2bbQojaQYCzFRA0hGqLGSzRGfZAoUTFGw4Oi0RcfTHwwIgnGRDFRHyQghOgLGiRYkcRo5RJC7I2CFUyB7Xa7l5k5Z47/7Cx1FVqIpm+clzk758z3/d/3XxZXSgU0m4vMJriPfZ3gqg7PukVshhAMyhRSnvKXB/fgMcPtaY6uTIARcj2v91S/yY2EwaO6EdH1kKYZlCIMopXwPOl518J3ZQL4kmvaF0f6Pjl+NJFKhkJmXDdSnGcMMxeNrsjesDSZXGBFQ7ohPQmhTBO9/xoHjaZR6kFQDR4wQobyF+/atjVfreKwKSMhyZhvlxBwFNP0XCR6d/Pie1taO9JpRqkjJZxezkRff+1VSsiPI6d0TUtwU9bchntwe240Wnac7/p/0x1BK7YeCeuZJDdNHWMRt84RdWD8/M7Tg4d/H5UVd1E8GjF0cZltvgKu6698tXff0MDHDz/alZ1Xdd0gEI3Qol3t2fb+aZ3oN87HMcuX6QqEMabEY1QVSvYYKZWYsmXLHGvz8oXru5ZWxT8cq5epqWl9w8PrPt3++YljnDKCMWes5Drbf/4pDxGn5oB4Uih6tqMMTWkMCYk9T/xZdIvhBPNeWLnowSXZLSfObPv1JGe00ah6ksFbjbHx/PiGPV8e7RnbvLK7d3jozf3fHC5N8HCITEy640VXCGxyYoVJxMSMqYlJ6Tg2ZRuW5S7Yo0nMn7ulefOhwYhGn+hsqwoZ0FyqIgyViSB7arK0pffgtwP9I6OjkzHLjFpQ/iDIQ1JxQ0Eh5AuyUBSMYtvGlCMhoho5dC5/qljYuCxsIO/Z7wehpu/LNTnS96pOYAsREGJCjFLl5OAQhRawHVS1/f6SHrxHhu6bA9AYKyEVPJyKrqo7Bi48ueSmkqj0jcnzgilMXjx4pCMeXpxMQbvUCfwOurQEUgRhUS7Tqk2DygN9lODiJGAiShUDqRh5QhrzaCw0XBJv/zIWwu4FV9cw8yoXu9PgEwsav55k/8vaqrjugmj8s8cef2vtPYlwuCz9SP0TYAo2UoI5qFzycFxYrQoUKSydiQkHaUgQ+yLWzR1/2PuGRhj1wf9OMhCWXWdNa/t79z+QS2eQQus6Ot/9oXfnkT7HdfFUgfualGJcxNoRZlg5SlHQjJWNkbTNNCfyneXZ9V1LnFqe6wTQw9BZm26/8401a03Gqo4D5G2ZuS/3rP76+DHbcXyJUAKGjjSqeFx6KRiD2C2CU74ysMxzKloyq4sPV7euyzXZkCRfeE0BYEcM44OHHnn61tscKaDp4QAqZ6JafX73rrHJogFFGVgUMb1QSqgmJAHZhXwiJ+8xTSBdqUhXTH10x83Ls5mpGgWc+iwC62OcB9A+LzBT+tLe3VsPHtA0nRAS5RwicmCGMstlCZuGKEYRHo6a4STXFpq4M8E3ruicb1l2Lb4AxMcJdiFdb0SH2bd/oP/o2bNPdffkUumOudlCpbxp755SpRozvA6LdTdnVjUvbstkUya3DC1cC8KV3r/QAbyuYIpwagOaYGLDCEGEjpwfe2bXDo2QNW3tqxa1tGfSlsHhpqxNUGinoCKnvm3cTEsQlK0/gjA+Mz4OJdCSTFJKARTaZwbERnTYT0vQeA/mOfyEv7DGl9e4r+dg5tv/DTrArHfyzAT/5/Q6wVXdm3WL/gIaaFWVqpY5igAAAABJRU5ErkJggg==">
   <style>
+    /* Farbwerte gespiegelt aus LearnPocket/Views/AppDesign.swift */
     :root {
       color-scheme: light dark;
-      --bg: #f6f4ef;
-      --surface: #fffdf8;
+      --bg: #f7f5f1;
+      --canvas: #ece7de;
+      --card: #fffcf8;
+      --panel: #f1eee7;
       --text: #1f2a28;
-      --muted: #5e6a67;
+      --muted: #5f6b67;
+      /* gegenueber AppDesign.mutedText abgedunkelt: der Originalwert #8B9591
+         erreicht auf Papierweiss nur 3.0:1 und faellt unter WCAG AA */
+      --faint: #66706c;
       --line: #d8d2c7;
+      --line-strong: #bdb5a8;
       --accent: #147d73;
       --accent-soft: #d9f1ee;
+      --accent-deep: #0b4f49;
+      /* Linktext auf --accent-soft (Callout, Badge) braucht mehr Kontrast als --accent */
+      --on-soft: #0b4f49;
       --shadow: rgba(31, 42, 40, 0.10);
+      --radius: 12px;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #151515;
-        --surface: #232323;
-        --text: #f4f4f1;
-        --muted: #c6c6c1;
-        --line: #31312d;
+        --canvas: #1c1c1c;
+        --card: #232323;
+        --panel: #2a2a2a;
+        --text: #f5f5f2;
+        --muted: #c7c7c2;
+        --faint: #9a9a95;
+        --line: #2f2f2a;
+        --line-strong: #3a3a35;
         --accent: #2aa89a;
         --accent-soft: #244844;
-        --shadow: rgba(0, 0, 0, 0.28);
+        --accent-deep: #1f6e66;
+        --on-soft: #7fe0d3;
+        --shadow: rgba(0, 0, 0, 0.32);
       }
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      padding: 32px 16px 64px;
       background: var(--bg);
       color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 17px;
       line-height: 1.6;
-      padding: 24px 16px 48px;
+      -webkit-text-size-adjust: 100%;
     }
 
-    main {
-      max-width: 840px;
-      margin: 0 auto;
-      background: var(--surface);
+    .wrap { max-width: 760px; margin: 0 auto; }
+
+    .card {
+      background: var(--card);
       border: 1px solid var(--line);
-      border-radius: 8px;
+      border-radius: var(--radius);
+      box-shadow: 0 10px 28px var(--shadow);
+    }
+
+    /* Kopfbereich */
+    .masthead {
+      display: flex;
+      align-items: center;
+      gap: 18px;
       padding: 28px;
-      box-shadow: 0 12px 28px var(--shadow);
+      margin-bottom: 20px;
     }
 
-    h1, h2 {
+    .masthead img {
+      width: 72px;
+      height: 72px;
+      flex: 0 0 auto;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px var(--shadow);
+    }
+
+    .masthead h1 {
+      margin: 0 0 4px;
+      font-size: 1.55rem;
       line-height: 1.2;
-      color: var(--accent);
-      margin: 0 0 0.75em;
+      color: var(--text);
+      letter-spacing: -0.01em;
     }
 
-    h1 {
-      font-size: 2rem;
+    .masthead .kicker {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 0.98rem;
     }
 
-    h2 {
-      font-size: 1.25rem;
-      margin-top: 1.8em;
-    }
-
-    p, ul {
-      margin: 0 0 1em;
-    }
-
-    ul {
-      padding-left: 1.25rem;
-    }
-
-    li {
-      margin: 0.5em 0;
-    }
-
-    .meta {
+    .badge {
       display: inline-block;
-      margin-bottom: 1rem;
-      padding: 0.35rem 0.65rem;
+      padding: 0.3rem 0.6rem;
       border-radius: 999px;
       background: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 600;
+      color: var(--on-soft);
+      font-size: 0.82rem;
+      font-weight: 650;
     }
 
-    .note {
-      padding: 14px 16px;
+    /* Inhaltsverzeichnis */
+    nav.toc { padding: 22px 28px; margin-bottom: 20px; }
+
+    nav.toc h2 {
+      margin: 0 0 12px;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--faint);
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: toc;
+      column-width: 250px;
+      column-gap: 32px;
+    }
+
+    nav.toc li {
+      counter-increment: toc;
+      display: flex;
+      gap: 0.5em;
+      margin: 7px 0;
+      break-inside: avoid;
+    }
+
+    nav.toc li::before {
+      content: counter(toc) ".";
+      flex: 0 0 1.5em;
+      text-align: right;
+      color: var(--faint);
+      font-variant-numeric: tabular-nums;
+    }
+
+    nav.toc a { color: var(--text); text-decoration: none; border-bottom: 1px solid transparent; }
+    nav.toc a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    main { padding: 8px 28px 28px; }
+
+    section { scroll-margin-top: 20px; padding-top: 20px; }
+
+    section + section { border-top: 1px solid var(--line); }
+
+    h2 {
+      font-size: 1.2rem;
+      line-height: 1.3;
+      color: var(--accent);
+      margin: 0 0 0.7em;
+      letter-spacing: -0.005em;
+    }
+
+    h2 .num { color: var(--faint); font-weight: 600; margin-right: 0.4em; font-variant-numeric: tabular-nums; }
+
+    h3 { font-size: 1rem; margin: 1.4em 0 0.5em; color: var(--text); }
+
+    p, ul { margin: 0 0 1em; }
+    ul { padding-left: 1.15rem; }
+    li { margin: 0.5em 0; }
+    li::marker { color: var(--accent); }
+
+    strong { color: var(--accent-deep); }
+    @media (prefers-color-scheme: dark) { strong { color: var(--text); } }
+
+    a { color: var(--accent); text-underline-offset: 2px; }
+    a:focus-visible, nav.toc a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 3px;
+    }
+
+    .callout {
+      padding: 16px 18px;
+      margin: 0 0 1em;
       border-left: 4px solid var(--accent);
+      border-radius: 0 var(--radius) var(--radius) 0;
       background: var(--accent-soft);
-      border-radius: 8px;
+      color: var(--text);
+    }
+    .callout p:last-child { margin-bottom: 0; }
+    .callout a { color: var(--on-soft); }
+    .callout strong { color: var(--text); }
+
+    address {
+      font-style: normal;
+      padding: 16px 18px;
+      margin: 0 0 1em;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      line-height: 1.7;
     }
 
-    a {
-      color: var(--accent);
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.87em;
+      padding: 0.12em 0.4em;
+      border-radius: 5px;
+      background: var(--canvas);
+      border: 1px solid var(--line);
+      overflow-wrap: anywhere;
     }
 
-    @media (max-width: 640px) {
-      body {
-        padding: 12px 12px 32px;
-      }
+    dl.facts { margin: 0; }
+    dl.facts div {
+      display: grid;
+      grid-template-columns: 11.5rem 1fr;
+      gap: 4px 16px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    dl.facts div:last-child { border-bottom: 0; }
+    dl.facts dt { color: var(--muted); font-weight: 600; font-size: 0.95rem; }
+    dl.facts dd { margin: 0; }
 
-      main {
-        padding: 20px;
-      }
+    footer {
+      max-width: 760px;
+      margin: 24px auto 0;
+      padding: 0 28px;
+      color: var(--faint);
+      font-size: 0.87rem;
+    }
 
-      h1 {
-        font-size: 1.7rem;
-      }
+    @media (max-width: 620px) {
+      body { padding: 16px 12px 40px; font-size: 16px; }
+      .masthead { flex-direction: column; align-items: flex-start; gap: 14px; padding: 22px; }
+      .masthead img { width: 60px; height: 60px; }
+      nav.toc { padding: 18px 22px; }
+      main { padding: 4px 22px 22px; }
+      footer { padding: 0 22px; }
+      dl.facts div { grid-template-columns: 1fr; gap: 2px; padding: 12px 0; }
+    }
+
+    @media print {
+      body { background: #fff; color: #000; padding: 0; font-size: 11pt; }
+      .card { border: 0; box-shadow: none; background: #fff; }
+      nav.toc { display: none; }
+      section { break-inside: avoid; }
+      a { color: #000; text-decoration: underline; }
+      a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; color: #444; }
     }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Datenschutzerklaerung fuer Pufferfish LearnPocket</h1>
-    <p class="meta">Stand: 9. Juli 2026</p>
+  <div class="wrap">
 
-    <p>
-      Diese Datenschutzerklaerung beschreibt die Datenverarbeitung in der iOS-App
-      Pufferfish LearnPocket. Die App ist fuer offline nutzbare Lernmaterialien ausgelegt.
-    </p>
+    <header class="card masthead">
+      <img src="data:image/png;base64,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" alt="" width="192" height="192">
+      <div>
+        <p class="kicker">Pufferfish LearnPocket für iOS</p>
+        <h1>Datenschutzerklärung</h1>
+        <span class="badge">Stand: 10. Juli 2026 · gilt ab App-Version 1.0</span>
+      </div>
+    </header>
 
-    <h2>Verantwortliche Stelle</h2>
-    <p>
-      Verantwortlich fuer das Angebot dieser App ist die Person oder Stelle, die
-      Pufferfish LearnPocket bereitstellt.
-    </p>
-    <p class="note">
-      Vor der App-Store-Veröffentlichung sollte hier noch ein konkreter Name und eine
-      Kontaktmoeglichkeit eingetragen werden.
-    </p>
+    <nav class="card toc" aria-label="Inhaltsverzeichnis">
+      <h2>Inhalt</h2>
+      <ol>
+        <li><a href="#verantwortlicher">Verantwortlicher</a></li>
+        <li><a href="#grundprinzip">Grundprinzip: alles bleibt auf dem Gerät</a></li>
+        <li><a href="#daten">Welche Daten die App speichert</a></li>
+        <li><a href="#berechtigungen">Berechtigungen und Tracking</a></li>
+        <li><a href="#externe-inhalte">Externe Inhalte in Materialien</a></li>
+        <li><a href="#apple">Apple-Systemdienste und Backups</a></li>
+        <li><a href="#loeschung">Löschung deiner Daten</a></li>
+        <li><a href="#anbieter">Verarbeitung durch den Anbieter</a></li>
+        <li><a href="#weitergabe">Weitergabe und Drittlandtransfer</a></li>
+        <li><a href="#automatisiert">Automatisierte Entscheidungsfindung</a></li>
+        <li><a href="#rechte">Deine Rechte</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="#aenderungen">Änderungen dieser Erklärung</a></li>
+      </ol>
+    </nav>
 
-    <h2>Welche Daten verarbeitet werden</h2>
-    <ul>
-      <li>Die App erstellt keine Nutzerkonten und fragt keine Anmeldedaten ab.</li>
-      <li>Die App enthaelt keine Werbe-, Analyse- oder Tracking-SDKs.</li>
-      <li>Importierte Faecher, HTML-Dateien, PDFs, ZIP-Inhalte, zugehoerige Assets, Fachfarben und ein optionales Logo werden lokal auf dem Geraet gespeichert.</li>
-    </ul>
+    <main class="card">
 
-    <h2>Zwecke der Verarbeitung</h2>
-    <p>
-      Die App verwendet gespeicherte Materialien ausschliesslich, um sie nach Faechern
-      zu organisieren und lokal anzuzeigen. Inhalte werden nicht automatisch an den
-      App-Anbieter oder an Dritte uebertragen.
-    </p>
+      <section id="einleitung">
+        <p>
+          Diese Erklärung beschreibt, wie die iOS-App <strong>Pufferfish LearnPocket</strong>
+          (nachfolgend „LearnPocket“) mit Daten umgeht und welche Daten beim Aufruf dieser Webseite
+          verarbeitet werden. LearnPocket organisiert Lernmaterialien wie HTML-Dateien, PDFs und
+          ZIP-Pakete und zeigt sie ohne Internetverbindung an.
+        </p>
+      </section>
 
-    <h2>Externe Inhalte in importierten Materialien</h2>
-    <p>
-      Importierte HTML-Dateien koennen externe Links, Bilder, Schriftarten, Stylesheets
-      oder Skripte enthalten. Wenn solche externen Inhalte geladen oder geoeffnet werden,
-      kann der jeweilige externe Anbieter technische Zugriffsdaten erhalten.
-    </p>
-    <p>
-      Fuer eine moeglichst datensparsame und offline nutzbare Verwendung sollten
-      importierte Materialien nur lokale Assets enthalten.
-    </p>
+      <section id="verantwortlicher">
+        <h2><span class="num">1</span>Verantwortlicher</h2>
+        <p>Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+        <address>
+          <strong>Stefan Venekamp</strong><br>
+          c/o Block Services<br>
+          Stuttgarter Str. 106<br>
+          70736 Fellbach<br>
+          Deutschland<br>
+          E-Mail: <a href="mailto:info@classtiles.de">info@classtiles.de</a>
+        </address>
+        <p>
+          Ein Datenschutzbeauftragter ist nicht bestellt; eine Benennungspflicht nach Art. 37 DSGVO,
+          § 38 BDSG besteht nicht.
+        </p>
+      </section>
 
-    <h2>Apple-Systemdienste</h2>
-    <p>
-      iOS kann App-Daten ueber Geraetebackups oder iCloud-Backup sichern, wenn dies in
-      den Systemeinstellungen aktiviert ist. Diagnose- und Absturzdaten an Apple richten
-      sich nach den iOS-Datenschutzeinstellungen des Geraets.
-    </p>
+      <section id="grundprinzip">
+        <h2><span class="num">2</span>Grundprinzip: alles bleibt auf dem Gerät</h2>
+        <p>
+          LearnPocket verarbeitet deine Lerninhalte <strong>ausschließlich lokal auf deinem Gerät</strong>.
+          Die App enthält keinen Netzwerkcode und baut von sich aus keine Verbindung zu einem Server des
+          Anbieters auf. Es gibt keinen Anbieter-Server, kein Nutzerkonto, keine Registrierung und keine
+          Analyse. Die App bindet keine Bibliotheken von Drittanbietern ein.
+        </p>
+        <div class="callout">
+          <p>
+            Der Anbieter hat <strong>keinen Zugriff</strong> auf die Inhalte, die du in LearnPocket
+            speicherst. Insoweit findet keine Verarbeitung durch den Anbieter statt. Verantwortlicher ist
+            der Anbieter nur für die in <a href="#anbieter">Abschnitt 8</a> beschriebenen Vorgänge:
+            den Betrieb dieser Webseite und den E-Mail-Kontakt.
+          </p>
+        </div>
+      </section>
 
-    <h2>Loeschung</h2>
-    <ul>
-      <li>Faecher und Materialien koennen direkt in der App geloescht werden.</li>
-      <li>In den Einstellungen entfernt "Alle Faecher und Materialien entfernen" die lokalen Lerninhalte, Assets und Fachfarben. Das Logo bleibt dabei erhalten.</li>
-      <li>Ein selbst gesetztes Logo kann in den Einstellungen separat entfernt werden.</li>
-    </ul>
+      <section id="daten">
+        <h2><span class="num">3</span>Welche Daten die App speichert</h2>
+        <p>
+          LearnPocket erstellt keine Nutzerkonten und fragt weder Namen noch E-Mail-Adressen oder
+          Anmeldedaten ab. Im Dokumentenbereich der App auf deinem Gerät werden gespeichert:
+        </p>
+        <dl class="facts">
+          <div>
+            <dt><code>Subjects/&lt;Fach&gt;/</code></dt>
+            <dd>Die von dir importierten Fächer mit HTML-Dateien, PDF-Dateien, entpackten ZIP-Inhalten und zugehörigen lokalen Assets wie Bildern, Stylesheets und Schriften.</dd>
+          </div>
+          <div>
+            <dt><code>.learnpocket/school-logo.&lt;Endung&gt;</code></dt>
+            <dd>Ein optionales Logo, das du selbst auswählst.</dd>
+          </div>
+          <div>
+            <dt><code>.learnpocket/subject-colors.json</code></dt>
+            <dd>Die von dir gewählten Farben der Fachkacheln.</dd>
+          </div>
+          <div>
+            <dt><code>.learnpocket/deleted-samples.txt</code></dt>
+            <dd>Eine Liste der Dateipfade mitgelieferter Beispielinhalte, die du gelöscht hast. Sie verhindert, dass gelöschte Beispiele beim nächsten Start erneut angelegt werden. Die Liste enthält nur Datei- und Ordnernamen, keine personenbezogenen Daten.</dd>
+          </div>
+        </dl>
+        <h3>Weitere technische Vorgänge</h3>
+        <ul>
+          <li>Beim Import einer ZIP-Datei entpackt die App vorübergehend in ein temporäres Verzeichnis und löscht dieses unmittelbar nach dem Import wieder.</li>
+          <li>Die App liest <strong>Änderungsdatum und Größe</strong> von Dateien, um beim Import zu erkennen, ob ein Material neu, geändert oder unverändert ist, und um dir das Änderungsdatum in der Materialliste anzuzeigen. Diese Angaben verlassen das Gerät nicht.</li>
+          <li>Öffnest du eine HTML-, PDF- oder ZIP-Datei aus einer anderen App heraus mit LearnPocket, wird eine Kopie im Dokumentenbereich der App abgelegt.</li>
+        </ul>
+      </section>
 
-    <h2>GitHub Pages als Hosting</h2>
-    <p>
-      Diese Seite kann ueber GitHub Pages bereitgestellt werden. Beim Aufruf einer
-      GitHub-Pages-Seite verarbeitet GitHub als Hosting-Anbieter technische Zugriffsdaten,
-      insbesondere IP-Adresse sowie Request- und Sicherheitsdaten, nach den eigenen
-      Datenschutzbestimmungen.
-    </p>
-    <p>
-      Weitere Informationen: <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement">GitHub Privacy Statement</a>
-    </p>
+      <section id="berechtigungen">
+        <h2><span class="num">4</span>Berechtigungen und Tracking</h2>
+        <p>
+          LearnPocket fordert <strong>keine Systemberechtigungen</strong> an. Die App greift nicht auf
+          Kamera, Fotomediathek, Mikrofon, Kontakte oder Standort zu. Materialien und das Logo wählst du
+          ausschließlich über den Dateiauswahldialog des Systems aus; die App erhält dabei nur Zugriff auf
+          die Datei oder den Ordner, den du selbst auswählst.
+        </p>
+        <p>
+          Die App enthält keine Werbe-, Analyse- oder Tracking-SDKs. Es findet kein Tracking im Sinne des
+          App-Tracking-Transparency-Frameworks statt; ein entsprechender Berechtigungsdialog wird nicht
+          angezeigt. Über die Werbe-ID deines Geräts werden keine Daten erhoben.
+        </p>
+      </section>
 
-    <h2>Rechte der betroffenen Personen</h2>
-    <p>
-      Betroffene Personen haben im Rahmen der anwendbaren Datenschutzgesetze insbesondere
-      Rechte auf Auskunft, Berichtigung, Loeschung und Einschraenkung der Verarbeitung.
-      Anfragen sind an die verantwortliche Stelle zu richten.
-    </p>
+      <section id="externe-inhalte">
+        <h2><span class="num">5</span>Externe Inhalte in Materialien</h2>
+        <p>
+          LearnPocket zeigt importierte HTML-Dateien in einer eingebetteten Webansicht an. Diese Ansicht
+          ist technisch nicht auf lokale Inhalte beschränkt. Daraus folgt:
+        </p>
+        <ul>
+          <li>
+            Verweist eine importierte HTML-Datei auf externe Ressourcen – etwa Bilder, Schriftarten,
+            Stylesheets oder Skripte von einem fremden Server –, <strong>werden diese beim Öffnen der Datei
+            automatisch geladen</strong>, ohne weiteres Zutun von dir. Der jeweilige Anbieter erhält dabei
+            technische Zugriffsdaten, insbesondere deine IP-Adresse.
+          </li>
+          <li>
+            Klickst du in einem Material auf einen externen Link, wird die Zielseite
+            <strong>innerhalb der App</strong> in derselben Webansicht geöffnet.
+          </li>
+        </ul>
+        <p>
+          Der Anbieter hat auf diese Vorgänge keinen Einfluss, da du die Materialien selbst importierst und
+          ihren Inhalt bestimmst. Für eine vollständig offline nutzbare und datensparsame Verwendung
+          solltest du nur Materialien importieren, die ausschließlich lokale Assets referenzieren. Die
+          mitgelieferten Beispielinhalte enthalten keine externen Verweise.
+        </p>
+      </section>
 
-    <h2>Kontakt</h2>
-    <p>
-      Kontakt fuer Datenschutzanfragen: hier bitte die Kontaktadresse des App-Anbieters
-      ergaenzen.
-    </p>
-  </main>
+      <section id="apple">
+        <h2><span class="num">6</span>Apple-Systemdienste und Backups</h2>
+        <p>
+          Die App legt ihre Daten im Dokumentenbereich ab. Dieser wird von iOS in Geräte- und iCloud-Backups
+          einbezogen, sofern du das in den Systemeinstellungen aktiviert hast. Ein solches Backup läuft über
+          dein eigenes Apple-Konto und dessen Bedingungen; der Anbieter hat darauf keinen Zugriff. Die App
+          nutzt keinen eigenen iCloud-Dienst und keine CloudKit-Synchronisation.
+        </p>
+        <p>
+          Ob Diagnose- und Absturzdaten an Apple übermittelt werden, richtet sich ausschließlich nach den
+          Datenschutzeinstellungen deines Geräts. Der Anbieter erhält von Apple keine personenbezogenen
+          Daten über dich.
+        </p>
+      </section>
+
+      <section id="loeschung">
+        <h2><span class="num">7</span>Löschung deiner Daten</h2>
+        <ul>
+          <li>Einzelne Fächer und Materialien lassen sich direkt in der App löschen.</li>
+          <li>
+            In den Einstellungen entfernt „Alle Fächer und Materialien entfernen“ sämtliche Fächer,
+            Materialien, zugehörige Assets und die gespeicherten Fachfarben. Das Logo bleibt dabei erhalten.
+            Die Liste gelöschter Beispielinhalte bleibt bestehen, damit die Beispiele nicht erneut angelegt
+            werden.
+          </li>
+          <li>Ein selbst gesetztes Logo kann in den Einstellungen separat entfernt werden.</li>
+          <li>Beim Löschen der App entfernt iOS sämtliche lokalen Daten der App vom Gerät.</li>
+        </ul>
+        <p>
+          Eine Speicherdauer gibt der Anbieter nicht vor: Die Daten bleiben so lange auf deinem Gerät, bis
+          du sie löschst.
+        </p>
+      </section>
+
+      <section id="anbieter">
+        <h2><span class="num">8</span>Verarbeitung durch den Anbieter</h2>
+        <p>
+          Abweichend von den übrigen Abschnitten ist der Anbieter in zwei eng umgrenzten Fällen selbst
+          Verantwortlicher.
+        </p>
+
+        <h3>8.1 Aufruf dieser Webseite</h3>
+        <p>
+          Diese Seite wird über GitHub Pages bereitgestellt. Anbieter ist GitHub, Inc.,
+          88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf verarbeitet GitHub
+          technische Zugriffsdaten, insbesondere IP-Adresse, Zeitpunkt der Anfrage, angeforderte Ressource
+          und User-Agent, nach den eigenen Datenschutzbestimmungen. Dabei können Daten in die USA
+          übermittelt werden.
+        </p>
+        <dl class="facts">
+          <div><dt>Zweck</dt><dd>Technisch fehlerfreie Bereitstellung dieser Datenschutzerklärung.</dd></div>
+          <div><dt>Rechtsgrundlage</dt><dd>Art. 6 Abs. 1 lit. f DSGVO – berechtigtes Interesse an einer sicheren und ständig erreichbaren Bereitstellung.</dd></div>
+          <div><dt>Speicherdauer</dt><dd>Nach den Vorgaben von GitHub. Der Anbieter erhält keine Server-Logfiles.</dd></div>
+        </dl>
+        <p>
+          Weitere Informationen:
+          <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement">GitHub Privacy Statement</a>
+        </p>
+
+        <h3>8.2 Kontaktaufnahme per E-Mail</h3>
+        <dl class="facts">
+          <div><dt>Verarbeitete Daten</dt><dd>Deine Absender-E-Mail-Adresse und der Inhalt deiner Nachricht.</dd></div>
+          <div><dt>Zweck</dt><dd>Bearbeitung und Beantwortung deiner Anfrage.</dd></div>
+          <div><dt>Rechtsgrundlage</dt><dd>Art. 6 Abs. 1 lit. b DSGVO, soweit die Anfrage das Nutzungsverhältnis betrifft, im Übrigen Art. 6 Abs. 1 lit. f DSGVO – berechtigtes Interesse an der Beantwortung von Anfragen.</dd></div>
+          <div><dt>Speicherdauer</dt><dd>Bis deine Anfrage abschließend bearbeitet ist, soweit keine gesetzlichen Aufbewahrungsfristen entgegenstehen.</dd></div>
+          <div><dt>Empfänger</dt><dd>Ausschließlich der Anbieter sowie der E-Mail-Provider, der das Postfach in seinem Auftrag betreibt.</dd></div>
+        </dl>
+      </section>
+
+      <section id="weitergabe">
+        <h2><span class="num">9</span>Weitergabe und Drittlandtransfer</h2>
+        <p>
+          Deine in der App gespeicherten Inhalte werden weder an den Anbieter noch an Dritte übermittelt.
+          Eine Übermittlung in Drittländer findet durch die App nicht statt. Beim Aufruf dieser Webseite
+          können Daten an GitHub in die USA übermittelt werden; Einzelheiten stehen in
+          <a href="#anbieter">Abschnitt 8.1</a>.
+        </p>
+      </section>
+
+      <section id="automatisiert">
+        <h2><span class="num">10</span>Automatisierte Entscheidungsfindung</h2>
+        <p>
+          Eine automatisierte Entscheidungsfindung einschließlich Profiling nach Art. 22 DSGVO findet nicht
+          statt.
+        </p>
+      </section>
+
+      <section id="rechte">
+        <h2><span class="num">11</span>Deine Rechte</h2>
+        <p>Im Rahmen der gesetzlichen Voraussetzungen stehen dir folgende Rechte zu:</p>
+        <ul>
+          <li>Auskunft über die verarbeiteten Daten (Art. 15 DSGVO)</li>
+          <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO)</li>
+          <li>Löschung (Art. 17 DSGVO)</li>
+          <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+          <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
+          <li>Widerspruch gegen eine Verarbeitung auf Grundlage berechtigter Interessen (Art. 21 DSGVO)</li>
+        </ul>
+        <p>
+          Diese Rechte kannst du gegenüber dem Anbieter für die in <a href="#anbieter">Abschnitt 8</a>
+          beschriebenen Vorgänge geltend machen. Auf die ausschließlich auf deinem Gerät gespeicherten
+          Inhalte hat der Anbieter keinen Zugriff; diese Daten kontrollierst du selbst über die
+          Löschfunktionen der App und deines Geräts (siehe <a href="#loeschung">Abschnitt 7</a>).
+        </p>
+        <p>
+          Unabhängig davon steht dir ein <strong>Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde</strong>
+          zu (Art. 77 DSGVO). Für den Anbieter zuständig ist der Landesbeauftragte für den Datenschutz und
+          die Informationsfreiheit Baden-Württemberg, Lautenschlagerstraße 20, 70173 Stuttgart. Du kannst
+          dich auch an die Aufsichtsbehörde deines gewöhnlichen Aufenthaltsorts wenden.
+        </p>
+      </section>
+
+      <section id="kontakt">
+        <h2><span class="num">12</span>Kontakt</h2>
+        <p>
+          Für Anfragen zum Datenschutz und zur Ausübung deiner Rechte wende dich bitte an
+          <a href="mailto:info@classtiles.de">info@classtiles.de</a> oder an die in
+          <a href="#verantwortlicher">Abschnitt 1</a> genannte Anschrift.
+        </p>
+      </section>
+
+      <section id="aenderungen">
+        <h2><span class="num">13</span>Änderungen dieser Erklärung</h2>
+        <p>
+          Diese Datenschutzerklärung wird angepasst, wenn sich die App oder die Rechtslage ändert. Es gilt
+          jeweils die auf dieser Seite veröffentlichte Fassung mit dem oben angegebenen Stand.
+        </p>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Pufferfish LearnPocket · Stand dieser Fassung: 10. Juli 2026 · Bereitgestellt über GitHub Pages.</p>
+    </footer>
+
+  </div>
 </body>
 </html>
