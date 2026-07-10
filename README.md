@@ -12,18 +12,24 @@ die Datenschutzerklaerung veroeffentlicht wird und das App-Repo privat bleiben k
 5. `Deploy from a branch` waehlen
 6. Branch `main` und Ordner `/ (root)` waehlen
 
-## Aktuell veroeffentlichte URL
+## Aktuell veroeffentlichte URLs
 
-Das Repo heisst derzeit `public-pages-learnpocket-privacy-`, die Seite ist live unter:
+Das Repo heisst derzeit `public-pages-learnpocket-privacy-`, die Seiten sind live unter:
 
-`https://classtiles-labs.github.io/public-pages-learnpocket-privacy-/`
+- Datenschutz: `https://classtiles-labs.github.io/public-pages-learnpocket-privacy-/`
+- Support: `https://classtiles-labs.github.io/public-pages-learnpocket-privacy-/support.html`
 
-Genau diese URL muss in App Store Connect im Feld `Datenschutzrichtlinie-URL` stehen.
-Wird das Repo spaeter auf `learnpocket-privacy` umbenannt, aendert sich die URL auf
-`https://classtiles-labs.github.io/learnpocket-privacy/` und muss in App Store Connect
-nachgezogen werden.
+Die erste URL gehoert in App Store Connect in das Feld `Datenschutzrichtlinie-URL`,
+die zweite in das Feld `Support-URL`. Beide Felder sind Pflicht.
+Wird das Repo spaeter auf `learnpocket-privacy` umbenannt, aendern sich beide URLs auf
+`https://classtiles-labs.github.io/learnpocket-privacy/...` und muessen in App Store
+Connect nachgezogen werden.
 
 ## Inhalt
 
 `index.html` ist eine Kopie von `privacy.html` aus dem App-Repo. Beide Dateien muessen
 identisch bleiben; nach jeder Aenderung an `privacy.html` erneut kopieren.
+
+`support.html` existiert nur hier und hat keine Entsprechung im App-Repo. Die dort
+genannte Kontaktanschrift muss mit dem Abschnitt `Verantwortlicher` in `privacy.html`
+uebereinstimmen.

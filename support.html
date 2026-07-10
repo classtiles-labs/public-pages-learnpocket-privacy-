@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support – Pufferfish LearnPocket</title>
+  <meta name="description" content="Support und Kontakt für die iOS-App Pufferfish LearnPocket: Hilfe zum Import von Materialien, häufige Fragen und Kontaktmöglichkeiten.">
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAAE9klEQVRIDe1VW2wUVRg+t5k5s7uzF/bCgmBp2bbQojaQYCzFRA0hGqLGSzRGfZAoUTFGw4Oi0RcfTHwwIgnGRDFRHyQghOgLGiRYkcRo5RJC7I2CFUyB7Xa7l5k5Z47/7Cx1FVqIpm+clzk758z3/d/3XxZXSgU0m4vMJriPfZ3gqg7PukVshhAMyhRSnvKXB/fgMcPtaY6uTIARcj2v91S/yY2EwaO6EdH1kKYZlCIMopXwPOl518J3ZQL4kmvaF0f6Pjl+NJFKhkJmXDdSnGcMMxeNrsjesDSZXGBFQ7ohPQmhTBO9/xoHjaZR6kFQDR4wQobyF+/atjVfreKwKSMhyZhvlxBwFNP0XCR6d/Pie1taO9JpRqkjJZxezkRff+1VSsiPI6d0TUtwU9bchntwe240Wnac7/p/0x1BK7YeCeuZJDdNHWMRt84RdWD8/M7Tg4d/H5UVd1E8GjF0cZltvgKu6698tXff0MDHDz/alZ1Xdd0gEI3Qol3t2fb+aZ3oN87HMcuX6QqEMabEY1QVSvYYKZWYsmXLHGvz8oXru5ZWxT8cq5epqWl9w8PrPt3++YljnDKCMWes5Drbf/4pDxGn5oB4Uih6tqMMTWkMCYk9T/xZdIvhBPNeXLnowSXZLSfObPv1JGe00ah6ksFbjbHx/PiGPV8e7RnbvLK7d3jozf3fHC5N8HCITEy640VXCGxyYoVJxMSMqYlJ6Tg2ZRuW5S7Yo0nMn7ulefOhwYhGn+hsqwoZ0FyqIgyViSB7arK0pffgtwP9I6OjkzHLjFpQ/iDIQ1JxQ0Eh5AuyUBSMYtvGlCMhoho5dC5/qljYuCxsIO/Z7wehpu/LNTnS96pOYAsREGJCjFLl5OAQhRawHVS1/f6SHrxHhu6bA9AYKyEVPJyKrqo7Bi48ueSmkqj0jcnzgilMXjx4pCMeXpxMQbvUCfwOurQEUgRhUS7Tqk2DygN9lODiJGAiShUDqRh5QhrzaCw0XBJv/zIWwu4FV9cw8yoXu9PgEwsav55k/8vaqrjugmj8s8cef2vtPYlwuCz9SP0TYAo2UoI5qFzycFxYrQoUKSydiQkHaUgQ+yLWzR1/2PuGRhj1wf9OMhCWXWdNa/t79z+QS2eQQus6Ot/9oXfnkT7HdfFUgfualGJcxNoRZlg5SlHQjJWNkbTNNCfyneXZ9V1LnFqe6wTQw9BZm26/8401a03Gqo4D5G2ZuS/3rP76+DHbcXyJUAKGjjSqeFx6KRiD2C2CU74ysMxzKloyq4sPV7euyzXZkCRfeE0BYEcM44MHHrl17scdKaDp4QAqZ6JafX73rrHJogFFGVgUMb1QSqgmJAHZhXwiJ+8xTSBdqUhXTH10x83Ls5mpGgWc+iwC62OcB9A+LzBT+tLe3VsPHtA0nRAS5RwicmCGMstlCZuGKEYRHo6a4STXFpq4M8E3ruicb1l2Lb4AxMcJdiFdb0SH2bd/oP/o2bNPdffkUumOudlCpbxp755SpRozvA6LdTdnVjUvbstkUya3DC1cC8KV3r/QAbyuYIpwagOaYGLDCEGEjpwfe2bXDo2QNW3tqxa1tGfSlsHhpqxNUGinoCKnvm3cTEsQlK0/gjA+Mz4OJdCSTFJKARTaZwbERnTYT0vQeA/mOfyEv7DGl9e4r+dg5tv/DTrArHfyzAT/5/Q6wVXdm3WL/gIaaFWVqpY5igAAAABJRU5ErkJggg==">
+  <style>
+    /* Farbwerte gespiegelt aus LearnPocket/Views/AppDesign.swift */
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f5f1;
+      --card: #fffcf8;
+      --text: #1f2a28;
+      --muted: #5f6b67;
+      --faint: #66706c;
+      --line: #d8d2c7;
+      --accent: #147d73;
+      --accent-soft: #d9f1ee;
+      --on-soft: #0b4f49;
+      --shadow: rgba(31, 42, 40, 0.10);
+      --radius: 12px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #151515;
+        --card: #232323;
+        --text: #f5f5f2;
+        --muted: #c7c7c2;
+        --faint: #9a9a95;
+        --line: #2f2f2a;
+        --accent: #2aa89a;
+        --accent-soft: #244844;
+        --on-soft: #7fe0d3;
+        --shadow: rgba(0, 0, 0, 0.32);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    .wrap { max-width: 760px; margin: 0 auto; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: 0 10px 28px var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    header { padding: 28px; }
+    main { padding: 8px 28px 28px; }
+
+    .kicker {
+      margin: 0 0 4px;
+      color: var(--muted);
+      font-size: 15px;
+      letter-spacing: 0.01em;
+    }
+
+    h1 { margin: 0 0 12px; font-size: 30px; line-height: 1.2; }
+
+    h2 {
+      margin: 2em 0 0.6em;
+      font-size: 20px;
+      line-height: 1.3;
+      padding-top: 1em;
+      border-top: 1px solid var(--line);
+    }
+
+    main section:first-of-type h2 { margin-top: 1em; border-top: 0; padding-top: 0; }
+
+    h3 { margin: 1.4em 0 0.3em; font-size: 17px; }
+
+    p, ul { margin: 0 0 1em; }
+    ul { padding-left: 1.2em; }
+    li { margin-bottom: 0.35em; }
+
+    a { color: var(--accent); text-underline-offset: 2px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--on-soft);
+      border-radius: 999px;
+      padding: 3px 12px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    address {
+      font-style: normal;
+      background: var(--accent-soft);
+      color: var(--on-soft);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+    address strong { color: var(--text); }
+    address a { color: var(--on-soft); }
+
+    footer {
+      padding: 0 28px;
+      color: var(--faint);
+      font-size: 14px;
+    }
+
+    @media (max-width: 560px) {
+      body { padding: 16px 12px 40px; font-size: 16px; }
+      header { padding: 22px; }
+      main { padding: 4px 22px 22px; }
+      footer { padding: 0 22px; }
+      h1 { font-size: 26px; }
+    }
+
+    @media print {
+      body { background: #fff; color: #000; padding: 0; font-size: 11pt; }
+      .card { border: 0; box-shadow: none; background: #fff; }
+      a { color: #000; text-decoration: underline; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header class="card">
+      <p class="kicker">Pufferfish LearnPocket für iOS</p>
+      <h1>Support</h1>
+      <span class="badge">Stand: 10. Juli 2026 · App-Version 1.0</span>
+    </header>
+
+    <main class="card">
+
+      <section id="kontakt">
+        <h2>Kontakt</h2>
+        <p>
+          Fragen, Fehlermeldungen und Verbesserungsvorschläge nehme ich per E-Mail entgegen.
+          Ich antworte in der Regel innerhalb weniger Werktage.
+        </p>
+        <address>
+          <strong>Stefan Venekamp</strong><br>
+          c/o Block Services<br>
+          Stuttgarter Str. 106<br>
+          70736 Fellbach<br>
+          Deutschland<br><br>
+          E-Mail: <a href="mailto:info@classtiles.de">info@classtiles.de</a>
+        </address>
+      </section>
+
+      <section id="systemvoraussetzungen">
+        <h2>Systemvoraussetzungen</h2>
+        <p>
+          LearnPocket benötigt iOS 17 oder neuer und läuft auf iPhone und iPad.
+          Eine Internetverbindung ist nicht erforderlich.
+        </p>
+      </section>
+
+      <section id="haeufige-fragen">
+        <h2>Häufige Fragen</h2>
+
+        <h3>Wie importiere ich Material?</h3>
+        <p>
+          Tippe auf ein Fach und dort auf das Plus-Symbol. Du kannst Dateien aus der
+          Dateien-App auswählen oder Material aus einer anderen App über „Teilen" an
+          LearnPocket übergeben. Unterstützt werden HTML-Dateien, PDF-Dokumente und
+          ZIP-Archive mit mehreren Materialien.
+        </p>
+
+        <h3>Wo werden meine Daten gespeichert?</h3>
+        <p>
+          Ausschließlich lokal auf deinem Gerät. LearnPocket überträgt keine Daten an
+          Server, verwendet kein Tracking und benötigt kein Nutzerkonto. Details stehen in
+          der <a href="./index.html">Datenschutzerklärung</a>.
+        </p>
+
+        <h3>Funktioniert die App offline?</h3>
+        <p>
+          Ja. Nach dem Import stehen alle Materialien ohne Internetverbindung zur Verfügung.
+          Lediglich Materialien, die selbst auf externe Inhalte verweisen, brauchen dafür
+          eine Verbindung.
+        </p>
+
+        <h3>Wie lösche ich meine Inhalte wieder?</h3>
+        <p>
+          In den Einstellungen der App findest du eine vollständige Bereinigung, die alle
+          Fächer und Materialien entfernt. Löschst du die App, werden ebenfalls sämtliche
+          gespeicherten Inhalte mitgelöscht.
+        </p>
+
+        <h3>Ein Material wird nicht korrekt angezeigt</h3>
+        <p>
+          Schick mir die betroffene Datei zusammen mit deiner iOS-Version an die oben
+          genannte Adresse. HTML-Material wird offline dargestellt; Inhalte, die auf
+          Skripte von externen Servern angewiesen sind, funktionieren möglicherweise nicht
+          vollständig.
+        </p>
+      </section>
+
+      <section id="datenschutz">
+        <h2>Datenschutz</h2>
+        <p>
+          Die vollständige Datenschutzerklärung findest du unter
+          <a href="./index.html">Datenschutzerklärung</a>.
+        </p>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Pufferfish LearnPocket · Stand dieser Fassung: 10. Juli 2026 · Bereitgestellt über GitHub Pages.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
